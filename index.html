@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ladrido y Maullidos — Alimentación Inteligente para tu Mejor Amigo</title>
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-icon">🐾</span> Ladrido y maullidos<span class="logo-accent"></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="inicio">
+    <!-- Decorative blobs -->
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+
+    <div class="hero-content">
+      <span class="hero-badge">✦ Tecnología para mascotas</span>
+      <h1 class="hero-title">Alimenta a tu perro<br /><em>desde cualquier lugar</em></h1>
+      <p class="hero-subtitle">
+        Dispensadores automáticos inteligentes que mantienen a tu mascota
+        feliz, saludable y bien alimentada — con o sin ti en casa.
+      </p>
+      <div class="hero-actions">
+        <a href="#productos" class="btn btn-primary">Comprar ahora →</a>
+        <a href="#beneficios" class="btn btn-ghost">Ver beneficios</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>+12 000</strong><span>mascotas felices</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>4.9 ★</strong><span>valoración media</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>5 años</strong><span>de garantía</span></div>
+      </div>
+    </div>
+
+    <div class="hero-image-wrap">
+      <div class="hero-img-frame">
+        <img
+          src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=700&q=80"
+          alt="Perro dorado junto a dispensador automático"
+          class="hero-img"
+          loading="eager"
+        />
+        <!-- Floating badge -->
+        <div class="hero-float-badge">
+          <span class="float-icon">⚡</span>
+          <div>
+            <strong>Control total</strong>
+            <small>desde tu celular</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE NOSOTROS ===================== -->
+  <section class="about" id="sobre">
+    <div class="container">
+      <div class="section-label">Sobre nosotros</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Cuidado inteligente<br />para quienes más quieres</h2>
+          <p>
+            En <strong>DogFeeder Pro</strong> desarrollamos tecnología de alimentación
+            automática que combina diseño premium con conectividad avanzada. Porque tu
+            perro merece lo mejor, incluso cuando no estás en casa.
+          </p>
+          <div class="mv-cards">
+            <div class="mv-card">
+              <span class="mv-icon">🎯</span>
+              <div>
+                <strong>Misión</strong>
+                <p>Revolucionar el bienestar animal mediante dispensadores inteligentes accesibles para todos.</p>
+              </div>
+            </div>
+            <div class="mv-card">
+              <span class="mv-icon">🌟</span>
+              <div>
+                <strong>Visión</strong>
+                <p>Ser la marca líder en alimentación automatizada para mascotas en América Latina.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-features">
+          <div class="feat-card">
+            <div class="feat-icon">📱</div>
+            <h3>App móvil</h3>
+            <p>Controla porciones y horarios desde tu smartphone en tiempo real.</p>
+          </div>
+          <div class="feat-card feat-card--accent">
+            <div class="feat-icon">🔔</div>
+            <h3>Alertas inteligentes</h3>
+            <p>Recibe notificaciones cuando el dispensador necesite recargarse.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">🥣</div>
+            <h3>Porciones exactas</h3>
+            <p>Dosificación precisa para cada raza y tamaño de perro.</p>
+          </div>
+          <div class="feat-card feat-card--accent">
+            <div class="feat-icon">🔒</div>
+            <h3>Seguro y hermético</h3>
+            <p>Materiales BPA-free que mantienen la frescura de la comida.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCTOS ===================== -->
+  <section class="products" id="productos">
+    <div class="container">
+      <div class="section-label">Nuestros productos</div>
+      <h2 class="section-title center">Elige el dispensador perfecto<br />para tu compañero</h2>
+
+      <div class="products-grid">
+
+        <!-- Producto 1 -->
+        <article class="product-card">
+          <div class="product-badge">Más vendido</div>
+          <div class="product-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=500&q=80"
+              alt="DogFeeder Smart 2L"
+              class="product-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Básico</span>
+            <h3 class="product-name">DogFeeder Smart 2L</h3>
+            <p class="product-desc">
+              Dispensador compacto ideal para razas pequeñas. Capacidad de 2 litros, 
+              programación de hasta 4 comidas diarias y conectividad Wi-Fi.
+            </p>
+            <div class="product-footer">
+              <span class="product-price">$129.900</span>
+              <a href="#contacto" class="btn btn-primary btn-sm">Comprar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="product-card product-card--featured">
+          <div class="product-badge product-badge--featured">Premium</div>
+          <div class="product-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500&q=80"
+              alt="DogFeeder Pro 5L"
+              class="product-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-body">
+            <span class="product-tag product-tag--featured">Recomendado</span>
+            <h3 class="product-name">DogFeeder Pro 5L</h3>
+            <p class="product-desc">
+              Nuestro modelo estrella. 5 litros de capacidad, cámara integrada HD, 
+              altavoz para llamar a tu mascota y control total desde la app.
+            </p>
+            <div class="product-footer">
+              <span class="product-price">$249.900</span>
+              <a href="#contacto" class="btn btn-primary btn-sm">Comprar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="product-card">
+          <div class="product-badge product-badge--new">Nuevo</div>
+          <div class="product-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500&q=80"
+              alt="DogFeeder Ultra 8L"
+              class="product-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-body">
+            <span class="product-tag">Profesional</span>
+            <h3 class="product-name">DogFeeder Ultra 8L</h3>
+            <p class="product-desc">
+              Para hogares con múltiples perros o razas grandes. 8 litros, doble 
+              tolva independiente, IA para detectar hábitos alimenticios y panel solar.
+            </p>
+            <div class="product-footer">
+              <span class="product-price">$389.900</span>
+              <a href="#contacto" class="btn btn-primary btn-sm">Comprar</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFICIOS ===================== -->
+  <section class="benefits" id="beneficios">
+    <div class="container">
+      <div class="section-label light">Por qué elegirnos</div>
+      <h2 class="section-title center light">Todo lo que necesitas<br />en un solo dispositivo</h2>
+
+      <div class="benefits-grid">
+
+        <div class="benefit-card">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">🕐</span>
+          </div>
+          <h3>Alimentación automática</h3>
+          <p>Programa hasta 6 comidas diarias con la cantidad exacta de alimento para cada momento del día.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">📅</span>
+          </div>
+          <h3>Control de horarios</h3>
+          <p>Establece rutinas de alimentación personalizadas que se adaptan a la dieta veterinaria de tu mascota.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">📲</span>
+          </div>
+          <h3>Uso desde celular</h3>
+          <p>App iOS y Android gratuita. Alimenta, monitorea y ajusta todo desde donde estés con un solo toque.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">❄️</span>
+          </div>
+          <h3>Comida siempre fresca</h3>
+          <p>Sistema hermético con desecante integrado que mantiene el alimento fresco hasta 21 días.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">📊</span>
+          </div>
+          <h3>Registro nutricional</h3>
+          <p>Historial completo de consumo. Comparte reportes directamente con tu veterinario.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">🛡️</span>
+          </div>
+          <h3>Garantía de 5 años</h3>
+          <p>Respaldo total en piezas y mano de obra. Soporte técnico 24/7 por chat, WhatsApp o llamada.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERÍA ===================== -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <div class="section-label">Galería</div>
+      <h2 class="section-title center">Momentos que hacen la diferencia</h2>
+
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--tall">
+          <img src="https://images.unsplash.com/photo-1544568100-847a948585b9?w=600&q=80" alt="Perro Labrador feliz" loading="lazy" />
+          <div class="gallery-overlay"><span>Labrador disfrutando su cena</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?w=500&q=80" alt="Perro pequeño comiendo" loading="lazy" />
+          <div class="gallery-overlay"><span>Porciones perfectas cada vez</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=500&q=80" alt="Perro con cuenco" loading="lazy" />
+          <div class="gallery-overlay"><span>Siempre listo para comer</span></div>
+        </div>
+        <div class="gallery-item gallery-item--wide">
+          <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=800&q=80" alt="Golden Retriever al aire libre" loading="lazy" />
+          <div class="gallery-overlay"><span>Golden Retriever bien nutrido</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?w=500&q=80" alt="Perro Husky" loading="lazy" />
+          <div class="gallery-overlay"><span>Nutrición para Husky Siberiano</span></div>
+        </div>
+      </div>
+
+      <!-- Video de YouTube -->
+      <div class="video-wrap">
+        <div class="video-label">▶ Cómo funciona DogFeeder Pro</div>
+        <div class="video-frame">
+          <iframe
+            src="2026-05-18_19-18-31_Lumina.mp4"
+            title="Dispensador automático para mascotas"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIOS ===================== -->
+  <section class="testimonials" id="testimonios">
+    <div class="container">
+      <div class="section-label">Testimonios</div>
+      <h2 class="section-title center">Lo que dicen nuestros<br />clientes satisfechos</h2>
+
+      <div class="testimonials-grid">
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "Desde que tengo el DogFeeder Pro 5L, mi ansiedad por dejar a Max solo 
+            desapareció. Lo puedo alimentar desde la oficina y verlo por la cámara. 
+            ¡Increíble producto!"
+          </p>
+          <div class="testi-author">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Laura García" class="testi-avatar" />
+            <div>
+              <strong>Laura García</strong>
+              <small>Bogotá, Colombia</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card testi-card--featured">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "Mi veterinario me recomendó controlar las porciones de Bruno y con 
+            DogFeeder Ultra 8L pude hacerlo perfectamente. En 3 meses bajó 2 kilos 
+            y está más activo que nunca. El mejor regalo que le he dado."
+          </p>
+          <div class="testi-author">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Carlos Mendoza" class="testi-avatar" />
+            <div>
+              <strong>Carlos Mendoza</strong>
+              <small>Medellín, Colombia</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "Tengo tres Beagles y el Ultra 8L con doble tolva ha sido la solución 
+            perfecta. La app es intuitiva y el soporte técnico respondió mis dudas 
+            en menos de 10 minutos. ¡100% recomendado!"
+          </p>
+          <div class="testi-author">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sofía Reyes" class="testi-avatar" />
+            <div>
+              <strong>Sofía Reyes</strong>
+              <small>Cali, Colombia</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-label">Contacto</div>
+          <h2 class="section-title">¿Listo para<br />dar el primer paso?</h2>
+          <p>Escríbenos y un asesor te ayudará a elegir el dispensador ideal para tu mascota.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <span>Bogotá, Colombia — Chapinero</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <span>+57 (1) 234 5678</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">✉️</span>
+              <span>hola@dogfeederpro.co</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🕐</span>
+              <span>Lunes – Sábado: 8am – 6pm</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario de contacto -->
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Nombre completo</label>
+              <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Teléfono (opcional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="+57 300 000 0000" />
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="5" placeholder="¿En qué podemos ayudarte?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Enviar mensaje →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo footer-logo">
+            <span class="logo-icon">🐾</span> DogFeeder<span class="logo-accent">Pro</span>
+          </a>
+          <p>Tecnología de alimentación inteligente para el bienestar de tu mascota.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Productos</h4>
+          <ul>
+            <li><a href="#productos">DogFeeder Smart 2L</a></li>
+            <li><a href="#productos">DogFeeder Pro 5L</a></li>
+            <li><a href="#productos">DogFeeder Ultra 8L</a></li>
+            <li><a href="#productos">Accesorios</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#sobre">Sobre nosotros</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Términos de uso</a></li>
+            <li><a href="#">Garantía y devoluciones</a></li>
+            <li><a href="#">Envíos</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 DogFeeder Pro. Todos los derechos reservados. Hecho con ❤️ para mascotas en Colombia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script: navbar scroll + toggle + form -->
+  <script>
+    // Scroll effect on navbar
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Mobile menu toggle
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+      toggle.classList.toggle('open');
+    });
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        links.classList.remove('open');
+        toggle.classList.remove('open');
+      });
+    });
+
+    // Simple form feedback
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      btn.textContent = '¡Mensaje enviado! ✓';
+      btn.style.background = 'var(--clr-green)';
+      setTimeout(() => { btn.textContent = 'Enviar mensaje →'; btn.style.background = ''; }, 3500);
+      this.reset();
+    });
+
+    // Intersection Observer for fade-in animations
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.product-card, .feat-card, .benefit-card, .testi-card, .gallery-item, .mv-card').forEach(el => {
+      el.classList.add('fade-up');
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
